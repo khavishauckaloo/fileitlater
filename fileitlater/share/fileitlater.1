@@ -1,0 +1,64 @@
+.TH FILEITLATER 1 "December 2026" "fileitlater 0.6.0" "User Commands"
+.SH NAME
+fileitlater \- rule-based file organiser for Linux
+.SH SYNOPSIS
+.B fileitlater
+.RI [ command ]
+.RI [ argument ]
+.SH DESCRIPTION
+Applies rules to folders: if a file matches, do something, when you choose.
+With no command, the window opens.
+.SH COMMANDS
+.TP
+.B gui
+Open the window.
+.TP
+.B list
+List the rules.
+.TP
+.BI preview " RULE"
+Show what a rule would do.
+.TP
+.BI run " RULE"
+Run a rule now.
+.TP
+.B pause ", " resume
+Stop or restart all automatic rules.
+.TP
+.B service-on ", " service-off
+Start or stop the background service (a systemd user unit).
+.TP
+.BI export " FILE" "\fR, " import " FILE"
+Save rules, or add them from a file, switched off.
+.TP
+.B demo
+Open the app and work through every screen on a temporary home folder.
+.TP
+.B selftest
+Check that everything works on this computer, using temporary files.
+.TP
+.B uninstall \fR[\fB\-\-purge\fR] [\fB\-\-yes\fR]
+Remove the app.
+.TP
+.B engine ", " tray ", " dbus
+Used internally by systemd, autostart and D-Bus.
+.SH D-BUS
+Name io.github.khavishauckaloo.FileItLater on the session bus:
+.BR ListRules ", " Preview ", " Run ", " Paused ", " SetPaused .
+.PP
+.nf
+busctl --user call io.github.khavishauckaloo.FileItLater \\
+  /io/github/khavishauckaloo/FileItLater \\
+  io.github.khavishauckaloo.FileItLater Run s "Invoices"
+.fi
+.SH FILES
+.TP
+.I ~/.local/share/fileitlater/
+Rules and activity (SQLite).
+.TP
+.I ~/.config/systemd/user/fileitlater.service
+The background service.
+.SH SEE ALSO
+.BR systemctl (1),
+.BR journalctl (1),
+.BR inotify (7)

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fileitlater"
+version = "0.7.0"
+description = "Rule-based file organiser for Linux. You said later, it's now."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Khavish Auckaloo" }]
+requires-python = ">=3.10"
+dependencies = ["PySide6_Essentials>=6.5", "Send2Trash>=1.8", "pyzipper>=0.3.6", "keyring>=23"]
+
+[project.scripts]
+fileitlater = "fileitlater.cli:main"
+
+[tool.setuptools]
+packages = ["fileitlater"]
+
+[tool.setuptools.package-data]
+fileitlater = ["icon.svg", "arrow.svg", "share/*"]
