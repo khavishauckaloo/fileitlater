@@ -1,0 +1,32 @@
+{
+  "name": "FileItLater",
+  "tagline": "Rule-based file organiser for Linux",
+  "description": "Pick a folder, say what to look for, what to do and when. FileItLater sorts, renames, compresses and tidies your files **by rules**, on demand, on a schedule or as they arrive.\n\nIt runs as a **systemd user service** that watches folders with **inotify**, with a D-Bus interface, a tray icon and a command line. Running rules by hand shows a preview first, and existing files are not overwritten.\n\nCurrently in beta, tested on Linux (x86_64, GNOME).",
+  "tags": [
+    "Python, PySide6, SQLite, systemd, inotify, D-Bus"
+  ],
+  "category": "Apps",
+  "type": "Automation",
+  "symbol": "layers",
+  "install_notes": "The .deb needs Python 3.14. On other versions, use the source download and run ./install.sh",
+  "downloads": [
+    {
+      "platform": "Linux",
+      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.0/fileitlater_amd64.deb",
+      "keep_updated": true
+    },
+    {
+      "platform": "Linux",
+      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.0/fileitlater-source.tar.gz",
+      "keep_updated": true
+    }
+  ],
+  "icon": ".github/icon.png",
+  "screenshots": [
+    ".github/app/main.png",
+    ".github/app/new-rule.png",
+    ".github/app/preview.png",
+    ".github/app/password-zip.png",
+    ".github/app/activity.png"
+  ]
+}
