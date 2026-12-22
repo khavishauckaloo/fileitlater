@@ -3,7 +3,12 @@
   "tagline": "Rule-based file organiser for Linux",
   "description": "Pick a folder, say what to look for, what to do and when. FileItLater sorts, renames, compresses and tidies your files **by rules**, on demand, on a schedule or as they arrive.\n\nIt runs as a **systemd user service** that watches folders with **inotify**, with a D-Bus interface, a tray icon and a command line. Running rules by hand shows a preview first, and existing files are not overwritten.\n\nCurrently in beta, tested on Linux (x86_64, GNOME).",
   "tags": [
-    "Python, PySide6, SQLite, systemd, inotify, D-Bus"
+    "Python",
+    "PySide6",
+    "SQLite",
+    "systemd",
+    "inotify",
+    "D-Bus"
   ],
   "category": "Apps",
   "type": "Automation",
