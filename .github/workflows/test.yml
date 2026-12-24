@@ -36,6 +36,11 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ./dist/*.deb
           fileitlater list
+      - name: Self-test the installed package
+        run: fileitlater selftest
+      - name: Click through the window without a screen
+        timeout-minutes: 10
+        run: fileitlater demo --fast --headless
       - uses: actions/upload-artifact@v4
         with:
           name: fileitlater-deb
