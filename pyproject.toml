@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fileitlater"
-version = "0.7.0"
+version = "0.7.1"
 description = "Rule-based file organiser for Linux. You said later, it's now."
 readme = "README.md"
 license = "MIT"
