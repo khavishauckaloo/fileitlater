@@ -65,7 +65,7 @@ Package: fileitlater
 Version: $version
 Architecture: $arch
 Maintainer: Khavish Auckaloo <a.khavish.personal@gmail.com>
-Depends: python$pyver, libxcb-cursor0, libnotify-bin, file
+Depends: python$pyver, libxcb-cursor0, libnotify-bin, file, libegl1, libgl1, libfontconfig1, libdbus-1-3, libxkbcommon0, libxkbcommon-x11-0, libx11-6, libx11-xcb1, libxcb-glx0, libxcb-icccm4, libxcb-keysyms1, libxcb-randr0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xkb1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libgssapi-krb5-2, libwayland-server0
 Recommends: pkexec
 Installed-Size: $(du -sk "$root" | cut -f1)
 Section: utils
