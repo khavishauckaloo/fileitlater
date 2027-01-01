@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/khavishauckaloo/fileitlater/actions/workflows/test.yml"><img src="https://github.com/khavishauckaloo/fileitlater/actions/workflows/test.yml/badge.svg" alt="tests"></a>
-  <a href="https://github.com/khavishauckaloo/fileitlater/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
-  <img src="https://img.shields.io/badge/status-beta-orange" alt="beta">
+  <a href="https://github.com/khavishauckaloo/fileitlater/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-8b2fd0" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Linux-8b2fd0" alt="Linux">
+  <img src="https://img.shields.io/badge/status-beta-8b2fd0" alt="beta">
 </p>
 
 A file organiser for Linux that works by rules. Pick a folder, say what to look for, what to do and when.

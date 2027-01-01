@@ -17,12 +17,12 @@
   "downloads": [
     {
       "platform": "Linux",
-      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.0/fileitlater_amd64.deb",
+      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.1/fileitlater_amd64.deb",
       "keep_updated": true
     },
     {
       "platform": "Linux",
-      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.0/fileitlater-source.tar.gz",
+      "url": "https://github.com/khavishauckaloo/fileitlater/releases/download/v0.7.1/fileitlater-source.tar.gz",
       "keep_updated": true
     }
   ],
